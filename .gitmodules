@@ -1,0 +1,3 @@
+[submodule "SmartHomeApp"]
+	path = SmartHomeApp
+	url = https://github.com/anantvsingh/SmartNestApp.git
